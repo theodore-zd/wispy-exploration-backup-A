@@ -1,6 +1,6 @@
 module github.com/kato-studio/wispy/template
 
-go 1.23.7
+go 1.24.0
 
 replace github.com/kato-studio/wispy/wispy_common => ../wispy_common
 
@@ -10,7 +10,7 @@ require (
 )
 
 require (
-	golang.org/x/crypto v0.38.0
-	golang.org/x/net v0.21.0 // indirect
-	golang.org/x/text v0.25.0 // indirect
+	golang.org/x/crypto v0.45.0
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/text v0.31.0 // indirect
 )
